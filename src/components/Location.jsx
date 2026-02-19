@@ -46,9 +46,8 @@ const Location = () => {
         {/* Contact Info */}
         <div className="flex-1 text-white space-y-6">
           <h3 className="text-2xl font-bold">Contact Details</h3>
-          <p className="text-gray-300"><span className="font-semibold text-cyan-400">Address:</span> 123 Motor City Road, Johannesburg, South Africa</p>
-          <p className="text-gray-300"><span className="font-semibold text-cyan-400">Phone:</span> +27 11 123 4567</p>
-          <p className="text-gray-300"><span className="font-semibold text-cyan-400">Email:</span> info@motorcityscrapyard.co.za</p>
+          <p className="text-gray-300"><span className="font-semibold text-cyan-400">Address:</span> 118 Iridium St , Roodepoort , South Africa</p>
+          <p className="text-gray-300"><span className="font-semibold text-cyan-400">Phone:</span> +27 11 763 4349 / 011 763 6342</p>
 
           <h3 className="text-2xl font-bold mt-6">Operating Hours</h3>
           <ul className="text-gray-300 space-y-1">

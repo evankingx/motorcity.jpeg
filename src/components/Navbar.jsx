@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { styles } from "../styles";
 import { navLinks } from "../constants";
-import { logo, menu, close } from "../assets";
+import { garage, menu, close } from "../assets";
 
 const Navbar = () => {
   const [active, setActive] = useState("");
@@ -28,8 +28,8 @@ const Navbar = () => {
           }}
         >
           <img
-            src={logo}
-            alt="logo"
+            src={garage}
+            alt="garage"
             className="w-12 h-12 object-contain drop-shadow-[0_0_12px_#00E0FF55]"
           />
           <div className="flex flex-col leading-tight">

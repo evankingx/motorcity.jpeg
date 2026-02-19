@@ -1,5 +1,5 @@
 //THIS IS MY THUMP NAILS
-import logo from "./Logo.jpeg";
+import garage from "./garage.png";
 import menu from "./menu.svg";
 import close from "./close.svg";
 
@@ -33,7 +33,7 @@ export {
   mazda,
   volvo,
   rover,
-  logo,
+  garage,
   menu,
   close,
 }

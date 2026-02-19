@@ -1,5 +1,5 @@
 /*THIS IS MY FILE IMPORTS*/
-import {bmw,toyota,vw,audi,hyundai,nissan,mercedes,kia,ford,suzuki,mazda,volvo,rover,logo,} from "../assets";
+import {bmw,toyota,vw,audi,hyundai,nissan,mercedes,kia,ford,suzuki,mazda,volvo,rover,garage,} from "../assets";
 
 /*THESE ARE MY NAVIGATION LINKS*/
 export const navLinks = [
@@ -78,7 +78,7 @@ const prices = [
   {
     package: "BASIC PACKAGE",
     package_price: "PRICE : R500",
-    icon: logo,
+    icon: garage,
     iconBg: "#000000",
     date: "1 MONTH SUBSCRIPTION",
     offers: [
@@ -92,7 +92,7 @@ const prices = [
   {
     package: "INTERMEDIATE PACKAGE",
     package_price: "PRICE : R800",
-    icon: logo,
+    icon: garage,
     iconBg: "#000000",
     date: "2 MONTH SUBSCRIPTION",
     offers: [
@@ -106,7 +106,7 @@ const prices = [
   {
     package: "PRO PACKAGE",
     package_price: "PRICE : R1000",
-    icon: logo,
+    icon: garage,
     iconBg: "#000000",
     date: "3 MONTH SUBSCRIPTION",
     offers: [
